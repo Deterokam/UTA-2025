@@ -1,0 +1,84 @@
+{% extends "index.html" %}
+{% block content %}
+{% load static %}
+
+        <!--begin::App Content-->
+<nav class="navbar navbar-light bg-darl my-3" style="box-shadow: 10px 10px 10px 10px rgba(0, 0, 0, 0.3);">
+  <div class="container-fluid">
+    <a class="navbar-brand text-light">Electrical Engineering Historic / L1</a>
+    <form class="d-flex" action="" method="post">
+        {% csrf_token %}
+        <div class="input-group input-group-sm bg-dark">
+        <input class="form-control form-control-navbar bg-secondary text-light" type="search" name="search" placeholder="Search..." aria-label="Search" style="font-family: 'Courier New', Courier, monospace;">
+        <div class="input-group-append">
+          <button class="btn btn-navbar" type="submit" style="color: white;">
+            <i class="bi bi-search"></i>
+          </button>
+        </div>
+      </div>
+      <a href="{% url 'energetic_system_CLASS' %}"><bi class="bi bi-arrow-left mx-5" style="color:  white;font-size: 25px;"></bi></a> 
+      <a href="{% url 'energetic_system_HIST_L1' %}"><bi class="bi bi-arrow-clockwise mx-5" style="color:  white;font-size: 25px;"></bi></a> 
+      <a href="{% url 'create-pdf' %}"><bi class="bi bi-printer mx-5" style="color:  white;font-size: 25px;"></bi></a> 
+      <a href="{% url 'energetic_system_REG_L1' %}"><bi class="bi bi-person-plus mx-5" style="color:  white;font-size: 23px;"></bi></a> 
+    </form>
+  </div>
+</nav>
+<div class=" text-center">
+       {% if historic %}
+<table class="table table-bordered table-hover px-2" style="box-shadow:10px 10px 10px 10px rgba(0, 0, 0, 0.3);">
+    <thead class="table-dark  text-center" style="font-family: 'Courier New', Courier, monospace;">
+        <tr>
+            <th>#</th>
+            <th>ID</th>
+            <th>name</th>
+            <th>lastname</th>
+            <th>sex</th>
+            <th>birthday</th>
+            <th>Email</th>
+            <th>contact</th>
+            <th>Address</th>
+            <th>action</th>
+        </tr>
+        </thead>
+        <tbody class="table-dark text-light text-center" style="font-family: 'Courier New', Courier, monospace;">
+            {% for get in historic %}
+            <tr>
+                <td>{{forloop.counter}}</td>
+                <td>{{get.rollno}}</td>
+                <td style="text-transform: uppercase;">{{get.name}}</td>
+                <td style="text-transform: uppercase;">{{get.lastname}}</td>
+                <td style="text-transform: uppercase;">{{get.sex}}</td>
+                <td>{{get.birthday}}</td>
+                <td>{{get.email}}</td>
+                <td>{{get.contact}}</td>
+                <td>{{get.address}}</td>
+                <td>
+                    <a href="{% url 'energetic_system_update_L1' get.pk %}"><button class="btn btn-warning"><i class="bi bi-pencil-square"></i></button></a>
+                    <form method="post"  action="{% url 'energetic_system_delete_L1' get.pk %}" class="d-inline">
+                        {% csrf_token %}
+                        <button type="submit" class="btn btn-danger"><i class="bi bi-trash3"></i></button>
+                    </form>
+                </td>
+            </tr>
+            {% endfor %}{% else %}
+            <tr>
+                <td colspan="10" class="text-center text-danger">TABLE EMPTY</td>
+            </tr>
+             {% endif %}
+        </tbody>
+</table>
+{% if historic.has_previous %}
+<a href="?page=1"></a>
+<a href="?page={{ historic.previous_page_number }}"><span class="" style="font-family: 'Courier New', Courier, monospace;position: relative;left:46px;" ><button class="btn btn-dark" style="font-size: 15px;box-shadow:5px 5px 1px 1px rgba(0, 0, 0, 0.3)"><bi class="bi bi-arrow-left" style="position: relative;top: 2px;"></bi>previous</button></span></a>
+{% endif %}
+page {{ historic.has_next }} {{ historic.paginator_num_pages }}
+
+{% if historic.has_next %}
+<a href="?page={{ historic.next_page_number }}"><span class="badge badge-info" style="font-family: 'Courier New', Courier, monospace;position: relative;right: 30px;" ><button class="btn btn-dark" style="font-size: 15px;box-shadow:5px 5px 1px 1px rgba(0, 0, 0, 0.3)">next<bi class="bi bi-arrow-right" style="position: relative;top: 2px;"></bi></button></span></a>
+{% endif %}   
+</div>
+ 
+
+
+
+{% endblock content %}

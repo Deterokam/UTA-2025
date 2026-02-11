@@ -1,0 +1,91 @@
+{% extends "index.html" %}
+{% block content %}
+{% load static %}
+        <!--begin::App Content Header-->
+        <div class="app-content-header">
+          <!--begin::Container-->
+          <div class="container-fluid">
+            <!--begin::Row-->
+            <div class="row">
+              <div class="col-sm-6"><h3 class="my-2  mb-3 text-light">Electrical Engineering sectors</h3></div>
+            </div>
+            <!--end::Row-->
+          </div>
+          <!--end::Container-->
+        </div>
+        <!--end::App Content Header-->
+        <!--begin::App Content-->
+        <div class="app-content">
+          <!--begin::Container-->
+          <div class="container-fluid">
+            <!--begin::Row-->
+            <div class="row">
+              <!--begin::Col-->
+              <div class="col-lg-4 col-6">
+                <!--begin::Small Box Widget 1-->
+                <a href="#" style="text-decoration: none;">
+                <div class="small-box text-bg-dark" style="box-shadow: 10px 10px 10px 10px rgba(0, 0, 0, 0.3);">
+                  <div class="text-center">
+                      <img src="{% static 'images/engeneering/trait_sign.png' %}" class="my-1" alt="">
+                    <p class="text-light" style="font-family: 'Courier New', Courier, monospace;">SIGNAL TRAITEMENT </p>
+                  </div> 
+                  
+                  <a
+                    href="#"
+                    class="small-box-footer link-light link-underline-opacity-0 link-underline-opacity-50-hover"
+                  >
+                    More info <i class="bi bi-link-45deg"></i>
+                  </a>
+                </a>
+                </div>
+                <!--end::Small Box Widget 1-->
+              </div>
+              <!--end::Col-->
+              <div class="col-lg-4 col-6">
+                <!--begin::Small Box Widget 1-->
+                <a href="{% url 'energetic_system_CLASS' %}" style="text-decoration: none;">
+                <div class="small-box text-bg-dark" style="box-shadow: 10px 10px 10px 10px rgba(0, 0, 0, 0.3);">
+                  <div class="text-center">
+                      <img src="{% static 'images/engeneering/eneg_sys.png' %}" class="my-1" alt="">
+                    <p class="text-light" style="font-family: 'Courier New', Courier, monospace;">ENERGETIC SYSTEM </p>
+                  </div> 
+                  
+                  <a
+                    href="{% url 'energetic_system_CLASS' %}"
+                    class="small-box-footer link-light link-underline-opacity-0 link-underline-opacity-50-hover"
+                  >
+                    More info <i class="bi bi-link-45deg"></i>
+                  </a>
+                </div>
+                </a>
+                <!--end::Small Box Widget 1-->
+              </div>
+              <!--end::Col-->
+              <div class="col-lg-4 col-6">
+              <a href="#" style="text-decoration: none;">
+                <!--begin::Small Box Widget 1-->
+                <div class="small-box text-bg-dark" style="box-shadow: 10px 10px 10px 10px rgba(0, 0, 0, 0.3);">
+                  <div class="text-center">
+                      <img src="{% static 'images/engeneering/robotic.png' %}" class="my-1" alt="">
+                    <p class="text-light" style="font-family: 'Courier New', Courier, monospace;">ROBOTIC</p>
+                  </div> 
+                  
+                  <a
+                    href="#"
+                    class="small-box-footer link-light link-underline-opacity-0 link-underline-opacity-50-hover"
+                  >
+                    More info <i class="bi bi-link-45deg"></i>
+                  </a>
+                </div>
+                <!--end::Small Box Widget 1-->
+              </div>
+            </div>
+            </a>
+            <!--end::Row-->
+            
+          </div>
+          <!--end::Container-->
+        </div>
+
+
+{% endblock content %}

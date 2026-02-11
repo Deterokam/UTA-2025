@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+{% load static %}
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="shortcut icon" href="{% static 'images/logo.png' %}">
+    <title>UTA | MANAGEMENT SYSTEM</title>
+</head>
+<body>
+<div class="div1 ">
+<h3 class="text-center text-light p-1" style="font-family: 'Courier New', Courier, monospace">WELCOM TO UTA MANAGEMENT SYSTEM</h3>
+</div>      
+
+<div class="container-fluid my-4 ">
+  <div class="row row-cols-1 row-cols-md-3 g-4 mx-4">
+  <div class="col col_1">
+      <img src="https://img.freepik.com/photos-gratuite/main-artiste-train-peindre-trait-noir-toile_23-2148117988.jpg" class="" alt="..." width="400px" height="250px" style="box-shadow: 10px 10px 10px 10px rgba(0, 0, 0, 0.3)">
+  </div>
+
+  <div class="col col_2">
+      <img src="https://www.esiee.fr/fileadmin/_processed_/d/c/csm_illustration-filiere-apprentissage-genie-mecanique-1920x1080_8447ec232c.jpg" class="" alt="..." width="400px" height="250px" style="box-shadow: 10px 10px 10px 10px rgba(0, 0, 0, 0.3)">
+      
+  </div>
+  <div class="col col_3" >
+      <img src="https://www.lenouveleconomiste.fr/wp-content/uploads/2021/10/conomie-en-temps-reel-826x459.jpg" class="" alt="..." width="400px" height="250px" style="box-shadow: 10px 10px 10px 10px rgba(0, 0, 0, 0.3)">
+  </div>
+  
+  <div class="col col_4">
+      <img src="https://cliniquelesfontaines.com/wp-content/uploads/2021/03/medecine.jpg" class="*" alt="..." width="400px" height="200px">
+  </div>
+
+  <div class="col col_5" style="box-shadow: 10px 10px 10px 10px rgba(0, 0, 0, 0.3)">
+      <img src="https://t4.ftcdn.net/jpg/11/21/54/93/360_F_1121549307_9Abl6UOl6VebKzQylg0nfIZUu2C5wv0S.jpg" class="" alt="..." width="400px" height="200px" style="box-shadow: 10px 10px 10px 10px rgba(0, 0, 0, 0.3)">
+  </div>
+  
+  <div class="col col_6">
+      <img src="https://t3.ftcdn.net/jpg/01/28/75/14/360_F_128751432_gWhfG7DCxgIR4oKn5W4AmnbaDOKf3pWa.jpg " class="" alt="..." width="400px" height="200px" style="box-shadow: 10px 10px 10px 10px rgba(0, 0, 0, 0.3)">
+  </div>
+
+
+</div>
+
+</div>
+<div class="btn_enter">
+  <a class="btn btn-primary" href="{% url 'fields' %}" style="font-family: 'Courier New', Courier, monospace">CLICK TO ENTER <bi class="bi bi-arrow-right"></bi></a>
+</div>
+<footer class="div2 text-light p-1">
+<p  class="p1"  style="font-family: 'Courier New', Courier, monospace">copyright&copy;2025</p>
+<p  class="p2"  style="font-family: 'Courier New', Courier, monospace">&reg;UNETCORPORATION</p>
+<a href="mailto:deterokam@gmail.com" class="text-light"><p  class="p3"  style="font-family: 'Courier New', Courier, monospace">deterokam@gmail.com</p></a>
+<p></p>
+<p></p>
+  
+</footer>
+    
+    
+    
+    
+    
+    
+<style>
+        /* CSS */
+        /* Import Google font - Poppins */
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+
+        body {
+            min-height: 100vh;
+            width: 100%;
+            background: #333;
+        }
+        .div1 {
+            width: 100%;
+            height: 40px;
+            background: #333;
+            box-shadow: 10px 10px 10px 10px rgba(0, 0, 0, 0.3);
+
+        }
+        .div2 {
+            width: 100%;
+            height: 30px;
+            background: #333;
+            box-shadow: 20px 10px 10px 10px rgba(0, 0, 0, 0.3);
+            position: relative;
+            top: 50px;
+            display: flex;
+            justify-content: space-between;
+            margin: auto;
+
+        }
+        .p2{
+          position: relative;
+          left: 18%;
+        }
+        .p3{
+          position: relative;
+          left: 242%;
+
+        }
+        a{
+          text-decoration: none;
+        }
+        .btn_enter{
+          position: absolute;
+          left: 43%;
+        }
+      
+
+    </style>
+</body>
+</html>
